@@ -31,31 +31,31 @@
 ------------------------------------------------------------------------------*/
 @font-face {
 	font-family: 'ETmodules';
-	src:url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot');
-	src:url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot#iefix') format('embedded-opentype'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff') format('woff'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf') format('truetype'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.svg#et-modules') format('svg');
+	src:url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot');
+	src:url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot#iefix') format('embedded-opentype'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff') format('woff'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf') format('truetype'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.svg#et-modules') format('svg');
 	font-weight: normal;
 	font-style: normal;
 }
 
 @font-face {
 	font-family: 'etbuilder';
-	src:url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/builder.eot');
-	src:url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/builder.eot#iefix') format('embedded-opentype'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/builder.woff') format('woff'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/builder.ttf') format('truetype'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/builder.svg#et-builder') format('svg');
+	src:url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/builder.eot');
+	src:url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/builder.eot#iefix') format('embedded-opentype'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/builder.woff') format('woff'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/builder.ttf') format('truetype'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/builder.svg#et-builder') format('svg');
 	font-weight: normal;
 	font-style: normal;
 }
 
 @font-face {
 	font-family: 'CodeSnippet';
-	src: url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/epanel/code-snippet.woff') format('woff'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/epanel/code-snippet.ttf') format('truetype'),
-		url('https://woodlandsun.com/wp-content/themes/Divi/core/admin/fonts/epanel/code-snippet.svg') format('svg');
+	src: url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/epanel/code-snippet.woff') format('woff'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/epanel/code-snippet.ttf') format('truetype'),
+		url('https://washdish.github.io/wp-content/themes/Divi/core/admin/fonts/epanel/code-snippet.svg') format('svg');
 	font-weight: normal;
 	font-style: normal;
 }
@@ -761,7 +761,7 @@ body.rtl.et-db:not(.et-fb-no-rtl) .et-core-tabs li.ui-state-default {
   6.0 - Loader
 ------------------------------------------------------------------------------*/
 .et-core-loader {
-	background: transparent url("https://woodlandsun.com/wp-content/themes/Divi/core/admin/images/loader.gif") 8px 9px no-repeat;
+	background: transparent url("https://washdish.github.io/wp-content/themes/Divi/core/admin/images/loader.gif") 8px 9px no-repeat;
 	transition: background, box-shadow 0.3s;
 	height: 50px;
 	width: 50px;

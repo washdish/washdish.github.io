@@ -2,9 +2,9 @@
     font-family: 'Titillium Web';
     font-weight: 600;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-SemiBold.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-SemiBold.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-SemiBold.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-SemiBold.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-SemiBold.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-SemiBold.ttf') format('truetype');
 }
 
 @font-face {
@@ -12,9 +12,9 @@
     font-weight: 700;
     font-style: normal;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Bold.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Bold.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Bold.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Bold.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Bold.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Bold.ttf') format('truetype');
 }
 
 @font-face {
@@ -22,18 +22,18 @@
     font-weight: 900;
     font-style: normal;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Black.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Black.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Black.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Black.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Black.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/TitilliumWeb-Black.ttf') format('truetype');
 }
 
 @font-face {
     font-family: 'Open Sans';
     font-weight: normal;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Regular.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Regular.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Regular.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Regular.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Regular.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Regular.ttf') format('truetype');
 }
 
 @font-face {
@@ -41,9 +41,9 @@
     font-weight: 500;
     font-style: normal;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Medium.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Medium.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Medium.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Medium.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Medium.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Medium.ttf') format('truetype');
 }
 
 @font-face {
@@ -51,9 +51,9 @@
     font-weight: 600;
     font-style: normal;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-SemiBold.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-SemiBold.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-SemiBold.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-SemiBold.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-SemiBold.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-SemiBold.ttf') format('truetype');
 }
 
 @font-face {
@@ -61,9 +61,9 @@
     font-weight: 700;
     font-style: normal;
     font-display: swap;
-    src: url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Bold.woff2') format('woff2'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Bold.woff') format('woff'),
-    url('https://woodlandsun.com/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Bold.ttf') format('truetype');
+    src: url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Bold.woff2') format('woff2'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Bold.woff') format('woff'),
+    url('https://washdish.github.io/wp-content/plugins/sucuri-scanner/inc/fonts/OpenSans-Bold.ttf') format('truetype');
 }
 
 body.toplevel_page_sucuriscan,

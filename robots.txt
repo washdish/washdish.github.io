@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: https://woodlandsun.com/sitemap_index.xml
+Sitemap: https://washdish.github.io/sitemap_index.xml

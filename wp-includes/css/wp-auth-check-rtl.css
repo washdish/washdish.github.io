@@ -63,7 +63,7 @@
 	right: 50%;
 	top: 50%;
 	margin: -10px -10px 0 0;
-	background: url(https://woodlandsun.com/wp-includes/images/spinner.gif) no-repeat center;
+	background: url(https://washdish.github.io/wp-includes/images/spinner.gif) no-repeat center;
 	background-size: 20px 20px;
 	transform: translateZ(0);
 }
@@ -71,7 +71,7 @@
 @media print,
 	(min-resolution: 120dpi) {
 	#wp-auth-check-form.loading::before {
-		background-image: url(https://woodlandsun.com/wp-includes/images/spinner-2x.gif);
+		background-image: url(https://washdish.github.io/wp-includes/images/spinner-2x.gif);
 	}
 
 }

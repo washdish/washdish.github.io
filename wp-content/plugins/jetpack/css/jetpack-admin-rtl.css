@@ -204,7 +204,7 @@
   width: 30px;
   height: 30px;
   vertical-align: middle;
-  background: url(https://woodlandsun.com/wp-content/plugins/jetpack/images/connect-plug.svg) center center no-repeat;
+  background: url(https://washdish.github.io/wp-content/plugins/jetpack/images/connect-plug.svg) center center no-repeat;
   background-size: 100%;
 }
 .download-jetpack::after {
@@ -249,8 +249,8 @@
  */
 @font-face {
   font-family: automatticons;
-  src: url(https://woodlandsun.com/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.eot);
-  src: url(https://woodlandsun.com/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.eot#iefix) format("embedded-opentype"), url(https://woodlandsun.com/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.woff) format("woff"), url(https://woodlandsun.com/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.ttf) format("truetype"), url(https://woodlandsun.com/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.svg#automatticonsregular) format("svg");
+  src: url(https://washdish.github.io/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.eot);
+  src: url(https://washdish.github.io/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.eot#iefix) format("embedded-opentype"), url(https://washdish.github.io/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.woff) format("woff"), url(https://washdish.github.io/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.ttf) format("truetype"), url(https://washdish.github.io/wp-content/plugins/jetpack/_inc/fonts/automatticons/automatticons.svg#automatticonsregular) format("svg");
   font-weight: 400;
   font-style: normal;
 }
@@ -347,8 +347,8 @@
   position: relative;
   width: 214px;
   margin-left: 6px;
-  background: url(https://woodlandsun.com/wp-content/plugins/jetpack/images/jetpack-logo.png) center center no-repeat;
-  background: url(https://woodlandsun.com/wp-content/plugins/jetpack/images/jetpack-logo.svg) center center no-repeat, none;
+  background: url(https://washdish.github.io/wp-content/plugins/jetpack/images/jetpack-logo.png) center center no-repeat;
+  background: url(https://washdish.github.io/wp-content/plugins/jetpack/images/jetpack-logo.svg) center center no-repeat, none;
   background-size: 183px auto;
   color: #fff;
   line-height: 60px;
@@ -971,7 +971,7 @@
   margin-inline: 0;
   padding: 24px;
   background-color: #fff;
-  background-image: url(https://woodlandsun.com/wp-content/plugins/jetpack/images/gradient.svg);
+  background-image: url(https://washdish.github.io/wp-content/plugins/jetpack/images/gradient.svg);
   background-repeat: no-repeat;
   background-position: left top;
   background-size: 380px auto;
@@ -1031,7 +1031,7 @@
   height: 40px;
   width: 100%;
   margin: 0;
-  background-image: url(https://woodlandsun.com/wp-content/plugins/jetpack/images/icon-search.svg);
+  background-image: url(https://washdish.github.io/wp-content/plugins/jetpack/images/icon-search.svg);
   background-repeat: no-repeat;
   background-position: 12px center;
   float: none;
