@@ -1,0 +1,25 @@
+{
+  "_index-2f5890d1.js": {
+    "file": "index-2f5890d1.js"
+  },
+  "admin.tsx": {
+    "file": "admin.tsx-2c4c8b82.js",
+    "imports": [
+      "_index-2f5890d1.js"
+    ],
+    "isEntry": true,
+    "src": "admin.tsx"
+  },
+  "main.tsx": {
+    "file": "main.tsx-80562b3e.js",
+    "imports": [
+      "_index-2f5890d1.js"
+    ],
+    "isEntry": true,
+    "src": "main.tsx"
+  },
+  "style.css": {
+    "file": "style.css",
+    "src": "style.css"
+  }
+}
