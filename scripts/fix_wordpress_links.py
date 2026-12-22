@@ -4,6 +4,9 @@
 The export includes links such as ``https://washdish.github.io/?page_id=2089``.
 The script derives the ID-to-URL mapping from each exported page's canonical
 and shortlink metadata, then updates HTML files in place.
+
+Run from the top dir:
+  python3 scripts/fix_wordpress_links.py
 """
 
 from __future__ import annotations
