@@ -89,7 +89,7 @@
                 {
                     "name": "Justin Sternberg",
                     "email": "justin@dsgnwrks.pro",
-                    "homepage": "https://dsgnwrks.pro",
+                    "homepage": "https://dsgnwrks.pro/",
                     "role": "Developer"
                 },
                 {
@@ -156,7 +156,7 @@
                 {
                     "name": "Jesse G. Donat",
                     "email": "donatj@gmail.com",
-                    "homepage": "https://donatstudios.com",
+                    "homepage": "https://donatstudios.com/",
                     "role": "Developer"
                 }
             ],
@@ -191,23 +191,23 @@
         },
         {
             "name": "groupone/wap-client",
-            "version": "3.2.1",
-            "version_normalized": "3.2.1.0",
+            "version": "3.2.2",
+            "version_normalized": "3.2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/One-com/wap-client.git",
-                "reference": "d3cf4afed3dfbe235ac16cc59fe596b5e300b653"
+                "reference": "eb4684e67e2944ee02a75fad3c652bfb26bb69ee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/One-com/wap-client/zipball/d3cf4afed3dfbe235ac16cc59fe596b5e300b653",
-                "reference": "d3cf4afed3dfbe235ac16cc59fe596b5e300b653",
+                "url": "https://api.github.com/repos/One-com/wap-client/zipball/eb4684e67e2944ee02a75fad3c652bfb26bb69ee",
+                "reference": "eb4684e67e2944ee02a75fad3c652bfb26bb69ee",
                 "shasum": ""
             },
             "require": {
                 "php": ">=7.4"
             },
-            "time": "2026-12-08T09:16:55+00:00",
+            "time": "2026-12-08T17:05:26+00:00",
             "type": "wordpress-plugin",
             "installation-source": "dist",
             "autoload": {
@@ -225,7 +225,7 @@
             "authors": [
                 {
                     "name": "group.one",
-                    "homepage": "https://www.group.one"
+                    "homepage": "https://www.group.one/"
                 }
             ],
             "description": "WordPress AI Platform (WAP) client library — drop-in Composer package for integrating AI chat into any WordPress plugin.",
